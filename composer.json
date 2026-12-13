@@ -5,15 +5,10 @@
     "license": "OSL-3.0",
     "authors": [
         {
-            "email": "info@mage2gen.com",
-            "name": "Mage2Gen"
-        },
-        {
             "email": "vijaymrami@gmail.com",
             "name": "vijay rami"
         }
     ],
-    "minimum-stability": "dev",
     "autoload": {
         "files": [
             "registration.php"
